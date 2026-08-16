@@ -1,0 +1,20 @@
+{
+ "tag": "company-about",
+ "url": "file:///tmp/pf2/osint-collection-workflow/demo_site/about.html",
+ "fetched_at": "2026-08-16T21:49:51.334018+00:00",
+ "status": null,
+ "content_type": "text/html",
+ "sha256": "dc7f1c303fd1686759880c70cced65c5c3c6d738734cd21cf0daa41231847861",
+ "size": 460,
+ "truncated": false,
+ "category": "web",
+ "evaluation": {
+  "provenance": 5,
+  "authority": 3,
+  "currency": 4,
+  "corroboration": 2,
+  "motive": 3,
+  "score": 3.4
+ },
+ "notes": ""
+}

@@ -1,0 +1,22 @@
+{
+  "_comment": "Source config for collect.py. url may use {target}. Evaluation scores (1-5) per SOURCE_EVALUATION.md rubric.",
+  "sources": [
+    {
+      "tag": "site-home", "category": "web",
+      "url": "https://{target}/",
+      "provenance": 5, "authority": 3, "currency": 4, "corroboration": 2, "motive": 3,
+      "notes": "primary page"
+    },
+    {
+      "tag": "robots", "category": "policy",
+      "url": "https://{target}/robots.txt",
+      "provenance": 5, "authority": 5, "currency": 4, "corroboration": 2, "motive": 5,
+      "notes": "check before deeper collection"
+    },
+    {
+      "tag": "security-txt", "category": "policy",
+      "url": "https://{target}/.well-known/security.txt",
+      "provenance": 5, "authority": 5, "currency": 4, "corroboration": 2, "motive": 5
+    }
+  ]
+}

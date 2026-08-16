@@ -1,0 +1,24 @@
+{
+ "target": "demo-company",
+ "started": "2026-08-16T214951Z",
+ "sources": [
+  {
+   "url": "file:///tmp/pf2/osint-collection-workflow/demo_site/index.html",
+   "tag": "company-index",
+   "sha256": "ef23ed35524ba81025f80ae3da22eaa92b26788a30852bee5374c328b10e716c",
+   "evaluation": 3.4
+  },
+  {
+   "url": "file:///tmp/pf2/osint-collection-workflow/demo_site/about.html",
+   "tag": "company-about",
+   "sha256": "dc7f1c303fd1686759880c70cced65c5c3c6d738734cd21cf0daa41231847861",
+   "evaluation": 3.4
+  },
+  {
+   "url": "file:///tmp/pf2/osint-collection-workflow/demo_site/team.html",
+   "tag": "company-team",
+   "sha256": "4bae0c2cb267d7af4fa1dc068d40675f48aa9a3e0c9290353c2552f251acfe1c",
+   "evaluation": 3.6
+  }
+ ]
+}

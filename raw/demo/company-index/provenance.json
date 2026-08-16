@@ -1,0 +1,20 @@
+{
+ "tag": "company-index",
+ "url": "file:///tmp/pf2/osint-collection-workflow/demo_site/index.html",
+ "fetched_at": "2026-08-16T21:49:51.333304+00:00",
+ "status": null,
+ "content_type": "text/html",
+ "sha256": "ef23ed35524ba81025f80ae3da22eaa92b26788a30852bee5374c328b10e716c",
+ "size": 457,
+ "truncated": false,
+ "category": "web",
+ "evaluation": {
+  "provenance": 5,
+  "authority": 3,
+  "currency": 4,
+  "corroboration": 2,
+  "motive": 3,
+  "score": 3.4
+ },
+ "notes": "primary corporate page"
+}

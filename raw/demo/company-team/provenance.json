@@ -1,0 +1,20 @@
+{
+ "tag": "company-team",
+ "url": "file:///tmp/pf2/osint-collection-workflow/demo_site/team.html",
+ "fetched_at": "2026-08-16T21:49:51.334601+00:00",
+ "status": null,
+ "content_type": "text/html",
+ "sha256": "4bae0c2cb267d7af4fa1dc068d40675f48aa9a3e0c9290353c2552f251acfe1c",
+ "size": 534,
+ "truncated": false,
+ "category": "web",
+ "evaluation": {
+  "provenance": 5,
+  "authority": 4,
+  "currency": 3,
+  "corroboration": 3,
+  "motive": 3,
+  "score": 3.6
+ },
+ "notes": "attribution: names + roles"
+}
